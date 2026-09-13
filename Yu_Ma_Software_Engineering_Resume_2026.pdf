@@ -1,0 +1,182 @@
+%PDF-1.3
+%#### ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R /F3 4 0 R /F4 5 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/BaseFont /Helvetica-BoldOblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+>>
+endobj
+5 0 obj
+<<
+/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F4 /Subtype /Type1 /Type /Font
+>>
+endobj
+6 0 obj
+<<
+/Contents 10 0 R /MediaBox [ 0 0 612 792 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+>>
+endobj
+8 0 obj
+<<
+/Author (anonymous) /CreationDate (D:20260913124017+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20260913124017+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (unspecified) /Title (untitled) /Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Count 1 /Kids [ 6 0 R ] /Type /Pages
+>>
+endobj
+10 0 obj
+<<
+/Length 4481
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+BT /F2 20 Tf 24 TL ET
+BT 1 0 0 1 276.55 748 Tm (Yu Ma) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+BT 1 0 0 1 143.9325 728 Tm (1\(516\)428-0480 | ym7603@rit.edu | github.com/Yuself | yuself.github.io | Troy, MI) Tj T* ET
+.8 w
+n 54 722 m 558 722 l S
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 54 707 Tm (Education) Tj T* ET
+.6 w
+n 54 705.5 m 107.174 705.5 l S
+BT /F2 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 54 691 Tm (Rochester Institute of Technology \(RIT\), Rochester, NY) Tj T* ET
+BT /F2 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 513.122 691 Tm (GPA: 3.68) Tj T* ET
+BT /F2 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 54 678 Tm (B.S. Game Design & Development, magna cum laude | Aug 2026) Tj T* ET
+BT /F2 9.1 Tf 10.92 TL ET
+BT 1 0 0 1 54 665 Tm (AI in Society Immersion | Coursework: Data Structures & Algorithms, AI-Centric Software) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 54 643 Tm (Skills) Tj T* ET
+.6 w
+n 54 641.5 m 82.743 641.5 l S
+BT /F2 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 54 627 Tm (Languages: C#, C++, JavaScript, Python, TypeScript, Java, HLSL) Tj T* ET
+BT /F2 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 54 614 Tm (Tech: React, Node.js/Express, MongoDB, Redis, Git/GitHub, Unity, Unreal, Direct3D 11, Azure) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 54 592 Tm (Selected Software Projects) Tj T* ET
+.6 w
+n 54 590.5 m 195.218 590.5 l S
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 60 576 Tm (Archive Guard RPG) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 506.776 576 Tm (Spring 2026) Tj T* ET
+BT /F3 9.4 Tf 11.28 TL ET
+BT 1 0 0 1 60 563 Tm (Full-Stack / Local LLM) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 56 549 Tm (-) Tj T* ET
+BT 1 0 0 1 69 549 Tm (Built a React/Express app with MongoDB and Redis-backed sessions.) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 56 536 Tm (-) Tj T* ET
+BT 1 0 0 1 69 536 Tm (Integrated local Ollama/qwen3 with baseline vs. structured prompts and deterministic) Tj T* ET
+BT 1 0 0 1 69 525 Tm (fallback on model failure.) Tj T* ET
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 60 508 Tm (Real-Time Rendering Pipeline) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 518.9265 508 Tm (Fall 2025) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 56 493 Tm (-) Tj T* ET
+BT 1 0 0 1 69 493 Tm (Built a C++/Direct3D 11 renderer with HLSL shaders and runtime validation.) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 56 480 Tm (-) Tj T* ET
+BT 1 0 0 1 69 480 Tm (Implemented GPU pipeline setup, shader compilation/binding, and render-stage debugging.) Tj T* ET
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 60 463 Tm (Casual Civ AI) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 506.776 463 Tm (Spring 2026) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 56 448 Tm (-) Tj T* ET
+BT 1 0 0 1 69 448 Tm (Built a turn-driven AI controller that maps world state to prioritized quests via strategy, threat,) Tj T* ET
+BT 1 0 0 1 69 437 Tm (and hostility scores.) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 56 424 Tm (-) Tj T* ET
+BT 1 0 0 1 69 424 Tm (Added CSV evaluation logs for selected actions, targets, resources, and unit-state data.) Tj T* ET
+BT /F2 11 Tf 13.2 TL ET
+BT 1 0 0 1 54 407 Tm (Experience) Tj T* ET
+.6 w
+n 54 405.5 m 112.696 405.5 l S
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 60 391 Tm (PeaceLand: Choose Your Memory) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 500.9715 391 Tm (2025-Present) Tj T* ET
+BT /F4 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 60 378 Tm (Game Design Lead / Production) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 56 364 Tm (-) Tj T* ET
+BT 1 0 0 1 69 364 Tm (Led production planning for a 10-person team, scoping tasks and tracking weekly priorities.) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 56 351 Tm (-) Tj T* ET
+BT 1 0 0 1 69 351 Tm (Built a runnable Unity prototype and documented technical/design decisions across disciplines.) Tj T* ET
+BT /F2 10 Tf 12 TL ET
+BT 1 0 0 1 60 334 Tm (U.S. Army National Guard) Tj T* ET
+BT /F1 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 500.9715 334 Tm (2023-Present) Tj T* ET
+BT /F4 9.5 Tf 11.4 TL ET
+BT 1 0 0 1 60 321 Tm (Water Treatment Specialist) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 56 307 Tm (-) Tj T* ET
+BT 1 0 0 1 69 307 Tm (Awarded the Army Achievement Medal for 2026 Annual Training water-quality support to the) Tj T* ET
+BT 1 0 0 1 69 296 Tm (27th Infantry Brigade Combat Team.) Tj T* ET
+BT /F1 9.2 Tf 11.04 TL ET
+BT 1 0 0 1 56 283 Tm (-) Tj T* ET
+BT 1 0 0 1 69 283 Tm (Verified bulk-water chlorine levels and identified equipment/storage shortfalls, supporting) Tj T* ET
+BT 1 0 0 1 69 272 Tm (20,000 gallons of operations without failure.) Tj T* ET
+ 
+endstream
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000061 00000 n 
+0000000122 00000 n 
+0000000229 00000 n 
+0000000341 00000 n 
+0000000460 00000 n 
+0000000575 00000 n 
+0000000769 00000 n 
+0000000837 00000 n 
+0000001098 00000 n 
+0000001157 00000 n 
+trailer
+<<
+/ID 
+[<2307103d0895974e16b505a62e361b67><2307103d0895974e16b505a62e361b67>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 8 0 R
+/Root 7 0 R
+/Size 11
+>>
+startxref
+5690
+%%EOF
