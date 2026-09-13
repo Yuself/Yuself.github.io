@@ -3,20 +3,62 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Yu Ma — Software Engineering Resume</title>
+  <title>Yu Ma | Software Engineer</title>
+  <meta name="description" content="Yu Ma — Software Engineer focused on full-stack systems, AI-driven interaction, and real-time software." />
   <style>
-    html, body { margin: 0; height: 100%; background: #f4f4f4; font-family: Arial, sans-serif; }
-    .bar { height: 44px; display: flex; align-items: center; justify-content: space-between; padding: 0 14px; background: #fff; border-bottom: 1px solid #ddd; box-sizing: border-box; }
-    .bar strong { font-size: 14px; }
-    .bar a { font-size: 13px; color: #111; }
-    iframe { width: 100%; height: calc(100vh - 44px); border: 0; background: #fff; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: #f4f4f4; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; color: #111; }
+    .bar {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 12px 18px;
+      background: #fff;
+      border-bottom: 1px solid #ddd;
+    }
+    .identity { min-width: 0; }
+    .name { font-size: 17px; font-weight: 700; letter-spacing: -0.01em; }
+    .tagline { margin-top: 2px; font-size: 13px; font-weight: 600; color: #444; }
+    .summary { margin-top: 3px; font-size: 12px; color: #6a6a6a; line-height: 1.35; }
+    .actions { display: flex; gap: 10px; flex-shrink: 0; }
+    .actions a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 0 12px;
+      border: 1px solid #ccc;
+      border-radius: 7px;
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 600;
+      color: #111;
+      background: #fff;
+    }
+    .actions a.primary { background: #111; color: #fff; border-color: #111; }
+    iframe { width: 100%; height: calc(100vh - 76px); border: 0; background: #fff; }
+    @media (max-width: 720px) {
+      .bar { align-items: flex-start; padding: 11px 12px; min-height: 96px; }
+      .summary { display: none; }
+      .actions { gap: 6px; }
+      .actions a { padding: 0 9px; }
+      iframe { height: calc(100vh - 96px); }
+    }
   </style>
 </head>
 <body>
   <div class="bar">
-    <strong>Yu Ma — Software Engineering Resume</strong>
-    <a href="Yu_Ma_Software_Engineering_Resume_2026.pdf" target="_blank" rel="noopener">Open PDF</a>
+    <div class="identity">
+      <div class="name">Yu Ma</div>
+      <div class="tagline">Software Engineering · AI Systems · Real-Time Graphics</div>
+      <div class="summary">Building reliable, interactive software across full-stack applications, local LLM workflows, decision systems, and real-time rendering.</div>
+    </div>
+    <div class="actions">
+      <a href="https://github.com/Yuself" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="primary" href="Yu_Ma_Software_Engineering_Resume_2026.pdf" target="_blank" rel="noopener">Open Resume PDF ↗</a>
+    </div>
   </div>
-  <iframe src="Yu_Ma_Software_Engineering_Resume_2026.pdf" title="Yu Ma Software Engineering Resume"></iframe>
+  <iframe src="Yu_Ma_Software_Engineering_Resume_2026.pdf" title="Yu Ma — Software Engineering Resume"></iframe>
 </body>
 </html>
